@@ -1,0 +1,2 @@
+# This is a placeholder for the translation file
+# The actual POT file should be generated using WP-CLI or translation tools
